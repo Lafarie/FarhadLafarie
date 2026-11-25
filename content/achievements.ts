@@ -115,14 +115,15 @@ export const ACHIEVEMENTS: Achievement[] = [
   },
   {
     id: "ai-2d-game-dev",
-    title: "AI-Assisted 2D Game Development Program",
-    organization: "Certified Completion",
-    year: "2025",
-    badge: "CERTIFIED PROGRAM",
+    title: "AI Assisted 2D Game Development Program",
+    organization: "American Center Colombo & AJAX (U.S. Embassy Sri Lanka)",
+    year: "2026",
+    badge: "VERIFIED CERTIFICATION",
     category: "certification",
     description:
-      "Comprehensive training in procedural 2D game mechanics, AI-assisted asset workflows, and Unity runtime architecture.",
-    tags: ["Unity", "Game Architecture", "AI Workflows"],
+      "Completed the intensive AI Assisted 2D Game Development Program at the American Center Colombo in collaboration with AJAX and the U.S. Embassy Sri Lanka. Developed 2D gameplay mechanics, interactive game loops, and AI-assisted asset workflows.",
+    tags: ["2D Game Dev", "AI Workflows", "American Center Colombo", "AJAX"],
+    link: "/certificates/ai-2d-game-dev-certificate.jpg",
   },
   {
     id: "devops-iac",
