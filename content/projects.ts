@@ -27,7 +27,7 @@ export const PROJECTS: Project[] = [
     id: "kapruka",
     title: "Kapruka Agra 2026",
     description:
-      "Chat shopping assistant for Kapruka.com using MCP tools, a streaming agent, product cards, cart, and guest checkout. Supports English, Sinhala, and Tanglish.",
+      "Chat shopping assistant built as a participant entry for the Kapruka Agent Challenge using MCP tools, a streaming agent, product cards, cart, and guest checkout. Supports English, Sinhala, and Tanglish.",
     image:
       "https://images.unsplash.com/photo-1556742111-a301076d9d18?w=800&q=80",
     link: "https://kapruka-agra.vercel.app/",

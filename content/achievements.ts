@@ -50,7 +50,7 @@ export const ACHIEVEMENTS: Achievement[] = [
     badge: "CHALLENGE PARTICIPANT",
     category: "hackathon",
     description:
-      "Participated in the national AI agent competition, engineering Kapruka Agra — an autonomous conversational shopping concierge with Model Context Protocol (MCP), Claude API, and dynamic catalog routing.",
+      "Competed as a participant in the national AI agent competition, engineering Kapruka Agra — an autonomous conversational shopping concierge with Model Context Protocol (MCP), Claude API, and dynamic catalog routing (participant entry).",
     tags: ["Autonomous Agents", "MCP", "Claude API", "AI Challenge"],
   },
   {

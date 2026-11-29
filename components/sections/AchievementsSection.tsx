@@ -43,7 +43,6 @@ const CATEGORY_TABS: { id: AchievementCategory; label: string; count: number }[]
 function getCategoryIcon(achievement: Achievement): LucideIcon {
   if (achievement.category === "award") {
     if (achievement.id.includes("nasa")) return Trophy;
-    if (achievement.id.includes("kapruka")) return Sparkles;
     return Award;
   }
   if (achievement.category === "hackathon") {
